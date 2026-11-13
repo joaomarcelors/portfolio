@@ -22,25 +22,20 @@
     <h1 class="titulo-secao">Descrição</h1>
     <!-- Descrição do Projeto -->
     <section class="descricao-projeto">
-        <p> Este projeto de pesquisa tem como objetivo desenvolver uma estratégia de cooperação entre um UAV 
-            (veículo aéreo não tripulado) e um UGV (veículo terrestre não tripulado). O trabalho foi desenvolvido
-             sob orientação do professor Murillo F. dos Santos. 
+        <p> Este projeto teve como objetivo desenvolver uma estratégia de cooperação entre um UAV (veículo aéreo não tripulado) e 
+            um UGV (veículo terrestre não tripulado) para otimização de trajetórias e eficiência energética em cenários de agricultura de precisão. 
+            A cooperação foi implementada em ambiente de simulação no Gazebo Sim, onde o UAV ficou responsável por rastrear a posição do 
+            rover e identificar obstáculos à sua frente utilizando marcadores ARUCO e enviar essas coordenadas para o rover, permitindo que 
+            ele execute desvio de trajetória. 
         </p> 
-        <p> A cooperação está sendo implementada em ambiente 
-                simulado no Gazebo Sim, utilizando o framework ROS 2 com C++ para comunicação entre os veículos. Ambos os robôs
-                 operam com o firmware PX4, e o gerenciamento de voo e navegação é realizado no QGroundControl. 
-                 A função principal do UAV é rastrear a posição do rover e identificar obstáculos à sua frente utilizando marcadores 
-                 ARUCO. 
-                 Ao detectar um obstáculo, o drone envia as coordenadas para o UGV, permitindo que ele execute desvio 
-                 de trajetória. A navegação é feito em corredores de vinha, sendo planejada por meio de campos potenciais, combinando uma força de atração
-                  em direção ao waypoint e uma força de repulsão baseada na posição e no tamanho dos obstáculos. 
+        <p> O UGV é responsável por navegar pelos corredores de vinhedo e sua navegação é planejada por meio de campos potenciais, 
+            combinando uma força de atração em direção ao waypoint e uma força de repulsão baseada na posição e no tamanho dos obstáculos.O desenvolvimento do código
+            foi feito utilizando o framework ROS2 com C++ integrado ao PX4 e ao QGroundControl.
         </p>
         <ul> 
-        <li><strong>UGV:</strong> Modelo diferencial customizado, equipado com marcador superior 
-        para rastreamento e câmera frontal para analise das plantações.</li>
+        <li><strong>UGV:</strong> Modelo diferencial, equipado com marcador superior para rastreamento e câmera frontal para análise das plantações.</li>
             <li><strong>UAV:</strong> 
-            Utilização do modelo X500 Quadrotor com câmera monocular voltada para baixo, permitindo a
-                detecção dos marcadores no rover e nos obstáculos.</li> 
+            Utilização do modelo X500 Quadrotor com câmera monocular voltada para baixo.</li> 
                 <li>Foi desenvolvido um artigo científico abordando a metodologia de cooperação entre os
                     dois veículos:
                     <a href="https://ieeexplore.ieee.org/document/11593270"
